@@ -3,6 +3,24 @@
   const DEFAULT_LANG = 'zh';
 
   const dict = {
+"财智游戏":"Wealth Games",
+"Wealth Games · 在故事中练习投资决策":"Wealth Games · Practice investment decisions",
+"穿越二十年 · 华尔街":"Twenty Years on Wall Street",
+"从2006到2025，在真实市场回报与人物故事中，体验你的投资人生。":"Experience an investing life from 2006 to 2025 through historical market returns and character-driven stories.",
+"进入财智游戏":"Explore Wealth Games",
+"返回彩石首页":"Back to Sandstone",
+"在故事中，练习判断":"Practice judgment through stories",
+"二十年市场风云，交出你的投资答卷":"Twenty years of market history. Your decisions. Your record.",
+"剧情互动 · 历史回报 · 组合配置":"Interactive story · Historical returns · Portfolio allocation",
+"开始游戏":"Play now",
+"2006—2025 · 约15–25分钟 · 中文 / English":"2006–2025 · About 15–25 minutes · 中文 / English",
+"从100万出发，在金融危机、科技浪潮与市场转折之间做出选择。观看剧情，配置投资组合，走向属于你的开放式结局。":"Start with one million. Navigate financial crises, technological change and market turning points. Watch the story, allocate your portfolio and discover your ending.",
+"二十年剧情":"Twenty-year story",
+"多种人生结局":"Multiple endings",
+"真实收益复盘":"Historical return review",
+"进度自动保存在当前浏览器。更换设备或清除浏览器数据不会同步存档。":"Progress is saved in this browser. Saves do not sync across devices or survive clearing browser data.",
+"投资教育体验，包含模拟假设，不构成投资建议。":"An educational simulation with modeling assumptions, not investment advice.",
+
     // Shared navigation
     '服务': 'Services',
     'AI平台': 'AI Platform',
@@ -715,6 +733,7 @@
   }
 
   function updateTitle(lang) {
+    if(location.pathname.startsWith('/games/')) { document.title=lang==='en'?'Wealth Games | SANDSTONE':'财智游戏 | SANDSTONE'; return; }
     const path = window.location.pathname.endsWith('/family-office-module.html')
       ? '/family-office-module.html'
       : 'default';
